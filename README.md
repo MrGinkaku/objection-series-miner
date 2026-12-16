@@ -11,7 +11,7 @@ No app, no code, no API key. Just one folder.
 **Claude Code:** copy the folder:
 
 ```bash
-git clone https://github.com/<your-username>/objection-series-miner.git
+git clone https://github.com/MrGinkaku/objection-series-miner.git
 cp -r objection-series-miner ~/.claude/skills/
 ```
 
