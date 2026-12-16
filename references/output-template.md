@@ -6,6 +6,10 @@ Layout is fixed so results can be pasted into a notes app or calendar. Language 
 
 `N items found: X problem-aware, Y comparing, Z hesitating. M inferred, K from user data.` Add a flag if a stage is under-represented, for example `Under-represented: comparing options.`
 
+## Label language
+
+Write titles, hooks, objections and one-liners in the user's language. Keep the machine-readable labels in English in every language so results stay easy to filter and sort: the source tags `inferred` and `from user data`, and the type names (myth, cost, trust, effort, timing, comparison, other). Stage names may be translated; if you translate them, use the same wording for every row.
+
 ## Quick mode
 
 One table, then one suggested order in one line.

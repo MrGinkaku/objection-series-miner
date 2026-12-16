@@ -67,7 +67,7 @@ The difference: specific doubts, a stage for each, a hook you can record today, 
 ```
 SKILL.md                  workflow and rules (short on purpose)
 references/               read only when needed: stages, types, series patterns, output template
-examples/                 three niches with full input and output
+examples/                 four examples: three standard-mode niches and one quick-mode
 ```
 
 ## Scope (v0.1)
